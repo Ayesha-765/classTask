@@ -1,0 +1,453 @@
+ * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+        font-family: 'Poppins', sans-serif;
+        /* Geometric Sans-Serif */
+        color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding-top: 15px;
+        padding-bottom: 40px;
+        background-color: #F8F8F8;
+    }
+
+    .navbar nav a {
+        margin: 0 15px;
+        text-decoration: none;
+        color: #000000;
+        font-size: 14px;
+        font-weight: 400;
+    }
+
+    .nav-right a {
+        margin-left: 20px;
+        font-size: 14px;
+        text-decoration: none;
+        padding-right: 20px;
+    }
+
+    .purple-link {
+        color: #451A64;
+        font-weight: 500;
+        font-size: 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 60px;
+        padding: 50px;
+    }
+
+    .hero-image img {
+        width: 100%;
+        max-width: 700px;
+        border-radius: 5px;
+    }
+
+    .hero-text {
+        max-width: 400px;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-weight: 400;
+        margin-bottom: 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+        font-weight: 500;
+        color: #2d1b3d;
+        margin-bottom: 25px;
+    }
+
+    .hero-text button {
+        background: #4B2A63;
+        color: white;
+        border: none;
+        padding: 15px 30px;
+        font-size: 20px;
+        font-weight: 400;
+        cursor: pointer;
+        letter-spacing: 0%;
+    }
+
+    /* Why Section */
+    .why-section {
+        text-align: center;
+        padding: 40px 8%;
+        padding-bottom: 80px;
+    }
+
+    .why-section h2 {
+        font-size: 28px;
+        margin-bottom: 50px;
+        font-weight: 600;
+    }
+
+    .features-grid {
+        display: flex;
+        justify-content: space-around;
+        align-items: flex-start;
+    }
+
+    .feature-item {
+        flex: 1;
+    }
+
+    .feature-item .icon {
+        font-size: 40px;
+        color: #4B2A63;
+        margin-bottom: 15px;
+        position: relative;
+        display: inline-block;
+    }
+
+    /* Simulated Icon Styles */
+    .feature-item .icon span {
+        font-size: 14px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -10%);
+        font-weight: bold;
+    }
+
+    .feature-item p {
+        font-size: 14px;
+        color: #555;
+        font-weight: 500;
+    }
+
+    /* ===== STEPS SECTION ===== */
+    .steps {
+        position: relative;
+    }
+
+    .steps .bg {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* GLASS OVERLAY */
+    .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 45%;
+        height: 88%;
+        background: rgba(255, 255, 255, 0.7);
+        backdrop-filter: blur(6px);
+        padding: 60px 50px;
+        margin: 20px;
+        text-align: center;
+    }
+
+    /* TEXT */
+    .overlay h2 {
+        font-size: 26px;
+        font-weight: 500;
+        margin-bottom: 30px;
+    }
+
+    .overlay h2 span {
+        font-size: 34px;
+        font-weight: 600;
+        color: #3b2354;
+    }
+
+    /* STEPS */
+    .step {
+        margin-bottom: 50px;
+        padding-inline: 80px;
+    }
+
+    .step h3 {
+        color: #5b2c83;
+        font-size: 18px;
+        margin-bottom: 6px;
+    }
+
+    .step p {
+        font-size: 13px;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* ===== BLOG SECTION ===== */
+    .blogs {
+        padding: 60px 80px;
+    }
+
+    .blogs h2 {
+        font-size: 22px;
+        margin-bottom: 30px;
+    }
+
+    /* GRID */
+    .blog-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+    }
+
+    /* CARD */
+    .card img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .card h4 {
+        margin-top: 12px;
+        font-size: 15px;
+        font-weight: 600;
+    }
+
+    .card p {
+        font-size: 13px;
+        color: #666;
+        margin-top: 6px;
+        line-height: 1.5;
+    }
+
+    /* BUTTON */
+    .view-btn {
+        display: block;
+        margin: 50px auto 0;
+        background: #4B2A63;
+        color: #fff;
+        border: none;
+        padding: 14px 40px;
+        font-size: 14px;
+        cursor: pointer;
+    }
+
+    /* ===== PROJECT SECTION ===== */
+    .projects {
+        padding: 80px;
+    }
+
+    .project-container {
+        display: flex;
+        align-items: center;
+        gap: 80px;
+    }
+
+    .project-img img {
+        width: 420px;
+        height: 320px;
+        object-fit: cover;
+    }
+
+    .project-content {
+        max-width: 500px;
+    }
+
+    .project-content h2 {
+        font-size: 26px;
+        margin-bottom: 15px;
+        text-decoration: underline;
+    }
+
+    .project-content p {
+        font-size: 13px;
+        color: #555;
+        line-height: 1.6;
+        margin-bottom: 15px;
+    }
+
+    .project-content button {
+        margin-top: 10px;
+        background: #5b2c83;
+        color: #fff;
+        border: none;
+        padding: 12px 30px;
+        cursor: pointer;
+    }
+
+    /* ===== TESTIMONIAL ===== */
+    .testimonials {
+        text-align: center;
+        padding: 80px 40px;
+    }
+
+    .testimonials h2 {
+        font-size: 22px;
+        margin-bottom: 10px;
+    }
+
+    .testimonials .sub {
+        max-width: 600px;
+        margin: 0 auto 50px;
+        font-size: 13px;
+        color: #000000;
+    }
+
+    .t-cards {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+    }
+
+    .t-card {
+        background: #fff;
+        padding: 25px;
+        width: 300px;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    }
+
+    .t-card img {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+    }
+
+    .t-card h4 {
+        font-size: 16px;
+    }
+
+    .t-card p {
+        font-size: 12px;
+        color: #000000;
+    }
+
+    /* ===== CONTACT ===== */
+    .contact {
+        padding: 0px 80px 80px 80px;
+    }
+
+    .contact h2 {
+        margin-bottom: 40px;
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    .contact form {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .contact input {
+        border: none;
+        border-bottom: 4px solid #ccc;
+        padding: 10px;
+        width: 300px;
+        outline: none;
+    }
+
+    .contact button {
+        background: #5b2c83;
+        color: #fff;
+        border: none;
+        padding: 14px 40px;
+        cursor: pointer;
+    }
+
+    .land-footer {
+        background-color: #f8f8f8;
+        /* The light grey background from pic */
+        padding: 80px 10% 40px 10%;
+        color: #333;
+    }
+
+    .footer-main {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        margin-bottom: 50px;
+        /* Space before the bottom nav row */
+    }
+
+    .footer-col {
+        flex: 1;
+    }
+
+    /* Branding Column */
+    .branding {
+        flex: 1.5;
+        /* Makes this column slightly wider */
+        padding-right: 50px;
+    }
+
+    .logo-box img {
+        width: 50px;
+        /* Logo size matching the reference */
+        margin-bottom: 20px;
+    }
+
+    .desc {
+        font-size: 13px;
+        line-height: 1.8;
+        color: #555;
+        text-align: left;
+    }
+
+    /* Headings */
+    .col-title {
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: 1.2px;
+        margin-bottom: 30px;
+        text-transform: uppercase;
+    }
+
+    /* List Items */
+    .services ul {
+        list-style: none;
+    }
+
+    .services ul li,
+    .contact p {
+        font-size: 14px;
+        margin-bottom: 15px;
+        color: #444;
+    }
+
+    /* THE FIX: Bottom Row Alignment */
+    .footer-bottom {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        /* This pulls the nav up to the same line as icons */
+        padding-top: 20px;
+    }
+
+    .social-icons {
+        display: flex;
+        gap: 20px;
+    }
+
+    .social-icons i {
+        font-size: 18px;
+        color: #000;
+        cursor: pointer;
+    }
+
+    /* Nav links alignment */
+    .footer-nav a {
+        text-decoration: none;
+        color: #333;
+        font-size: 14px;
+        margin-left: 35px;
+        font-weight: 500;
+    }
