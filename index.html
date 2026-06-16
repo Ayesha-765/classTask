@@ -34,6 +34,10 @@
             <a href="#" class="purple-link">Join as Design Expert</a>
             <a href="#" class="purple-link">Partner with LAND Interiors</a>
         </div>
+
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
     </header>
 
     <!-- Hero Section -->
@@ -254,6 +258,15 @@
             </nav>
         </div>
     </footer>
+
+    <script>
+        const menuToggle = document.querySelector('.menu-toggle');
+        const nav = document.querySelector('.navbar nav');
+
+        menuToggle.addEventListener('click', () => {
+            nav.classList.toggle('active');
+        });
+    </script>
 </body>
 
 </html>
